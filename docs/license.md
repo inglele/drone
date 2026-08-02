@@ -1,72 +1,78 @@
-# Patenti, registrazione e attestati
+# Licences, registration and pilot competence
 
-> Fonte: [ENAC — Piloti UAS](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/) · [Operatori di droni](https://www.enac.gov.it/sicurezza-aerea/droni/operatori-di-droni-uas/). Aggiornamento pagine ENAC: 2024, verificate il 2026-08-02.
+> Source: [ENAC — UAS pilots](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/) · [D-Flight — services](https://www.d-flight.it/new_portal/servizi-d-flight/) · [EASA — Open category](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones).
 
-## Chi deve fare cosa
+## Two different roles
 
-Due ruoli distinti, spesso la stessa persona:
+| Role | Who | Main duty |
+|---|---|---|
+| **UAS operator** | The natural or legal person responsible for the operation | Register on D-Flight (when required), display the operator code, insure the operation |
+| **Remote pilot** | The person who flies the aircraft | Hold the competence certificate required for the subcategory and fly within its limits |
 
-- **Operatore UAS:** chi è responsabile del drone. Si registra, ottiene il codice operatore, assicura il mezzo, garantisce piloti formati.
-- **Pilota remoto:** chi materialmente pilota. Deve avere l'attestato adeguato alla sottocategoria.
+They can be the same person (typical private use) or different people (club, company, school).
 
-## Registrazione operatore (D-Flight)
+## Operator registration (D-Flight)
 
-- Obbligatoria per **tutti** gli operatori sul [portale D-Flight](https://www.d-flight.it/new_portal/).
-- Dopo la registrazione si ottiene un **codice identificativo europeo in formato QR code**, unico per tutti i droni dell'operatore, citato agli artt. 6 e 9 del Regolamento e conforme alla nomenclatura EASA.
-- Il QR/codice operatore va **apposto su ciascun drone** e, quando obbligatorio, **caricato nel modulo Direct Remote ID**.
+Registration is **mandatory** for the operator of a UAS that:
 
-### Eccezioni alla registrazione
+- has a mass of **250 g or more**, **or**
+- is under 250 g but carries a **sensor able to capture personal data** (typically a camera).
 
-- Drone **< 250 g senza camera/sensore** capace di acquisire dati personali: registrazione non richiesta.
-- Drone **giocattolo** conforme alla Direttiva 2009/48/CE: esente dagli obblighi standard.
-- In tutti gli altri casi (anche < 250 g **con** camera): registrazione richiesta.
+### What you get
 
-## Attestati per la categoria Open
+1. An **operator registration number**.
+2. A **QR code** to affix on every aircraft of the fleet (visible and durable).
+3. Access to D-Flight services (fleet, declarations, maps).
 
-### A1/A3 — "Prova di completamento della formazione online"
+### Exceptions
 
-- Obbligatorio per pilotare droni **≥ 250 g** in categoria Open.
-- Esame **online** sulla piattaforma [Servizi WEB ENAC](https://serviziweb.enac.gov.it/), autenticazione **SPID** (minorenni: procedura con documento del genitore/tutore).
-- **40 domande** a risposta multipla, **60 minuti**. +2 corretta, 0 non data, −1 errata. Soglia **60/80 = 75%**.
-- Diritto fisso **€ 31,00**: un "gettone" = **4 tentativi**.
-- **Validità 5 anni.**
-- Dal 2 novembre 2024 nuovo database domande.
+- Toys under the Toy Safety Directive and very light aircraft **without a camera** and under 250 g generally do **not** require registration.
+- Always check the [ENAC FAQ](https://www.enac.gov.it/sicurezza-aerea/droni/faq-droni) and the product label before assuming an exception.
 
-### A2 — "Certificato di Competenza di Pilota Remoto"
+Portal: [d-flight.it](https://www.d-flight.it/new_portal/).
 
-Tre requisiti:
+## Pilot certificates — Open category
 
-1. essere già in possesso dell'attestato **A1/A3**;
-2. dichiarare l'**autoaddestramento pratico** (self-practical training) condotto secondo le condizioni A3;
-3. superare un **ulteriore esame teorico** di **30 domande / 60 minuti**, soglia **45/60 = 75%**, sorvegliato presso una **[Entità Riconosciuta](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/entita-riconosciute/)** o proctored online.
+### A1 / A3 certificate
 
-- Precondizioni: cittadino maggiorenne con SPID (16–17 anni con consenso del tutore); almeno **15 giorni** dal conseguimento A1/A3.
-- Diritto fisso **€ 31,00** = **5 tentativi** presso la Entità Riconosciuta (che può applicare una tariffa d'esame propria, non regolata da ENAC).
-- **Validità 5 anni.**
+- **Online theory exam** on the ENAC web services portal.
+- Cost: **€31** (ENAC fee at the time of writing).
+- Validity: **5 years**.
+- Required for almost every non-toy drone used in Open A1 or A3.
+- Covers basic air law, safety, privacy and operational limitations.
 
-## Categoria Specific
+Start here: [How to become an Open A1/A3 UAS pilot](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/come-si-diventa-pilota-uas-drone-open-a1a3).
 
-- Registrazione operatore su D-Flight comunque necessaria; se già registrato in Open non serve una nuova registrazione ma occorre un **abbonamento "PRO"**.
-- Le competenze del pilota dipendono dallo scenario standard europeo, dall'autorizzazione operativa ENAC o dal LUC applicabile.
+### A2 certificate
 
-## Età minima
+- Required to operate in **Open A2** (closer to uninvolved people, typically with class **C2** aircraft).
+- Builds on A1/A3: extra theory + a **self-practical training** declaration.
+- Same **5-year** validity.
+- Exam also on ENAC web services.
 
-- Riferimento europeo ordinario: **16 anni** per il pilota remoto.
-- Eccezioni: nessun minimo se il drone è un giocattolo; possibili operazioni sotto supervisione; uno Stato può abbassare il limite fino a 12 anni con effetto solo sul proprio territorio.
-- Prima di affidare il mezzo a un minore verificare la regola italiana corrente e la classe concreta.
+Details: [How to become an Open A2 UAS pilot](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/come-si-diventa-pilota-uas-drone-open-a2/).
 
-## Assicurazione
+### Specific category
 
-- ENAC richiede una **copertura RC** verso terzi, adeguata al tipo di operazione. Indicata come obbligatoria anche nel riepilogo dedicato ai droni **< 250 g con telecamera**.
+Operations that do not fit Open (beyond visual line of sight, over assemblies of people, heavier aircraft, etc.) fall into **Specific**. Competence is defined by the operational authorisation, STS (standard scenario) or LUC, not by the simple A1/A3/A2 certificates alone.
 
-## Attestati esteri
+> ⚠️ Italian national standard scenarios **IT-STS01 / IT-STS02** are **no longer valid from 1 January 2026**. Use the current EU STS / authorisation path published by ENAC.
 
-- Un attestato di pilota remoto rilasciato da un'altra Autorità nazionale EASA va inoltrato a ENAC via [Servizi WEB](https://serviziweb.enac.gov.it/) per verifiche e acquisizione nel database, in particolare per accedere a un livello superiore (es. A2 in Italia partendo da A1/A3 estero).
-- Codice pilota remoto formato `NNN-RP-xxxxxxxxx`.
+## Minimum age
 
-## Link
+EU rules set a default minimum age of **16** for remote pilots in the Open category, with limited national flexibility for lower ages under supervision. Check the current ENAC page for the Italian implementation before involving a minor as pilot.
 
-- [ENAC — Come si diventa Pilota UAS OPEN A1/A3](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/come-si-diventa-pilota-uas-drone-open-a1a3)
-- [ENAC — Come si diventa Pilota UAS OPEN A2](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/come-si-diventa-pilota-uas-drone-open-a2/)
-- [ENAC — Registrazione operatori categoria specifica](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-specifica-specific-category/registrazione-degli-operatori)
-- [ENAC — Riconoscimento attestati esteri](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/riconoscimento-degli-attestati-uas-conseguiti-allestero/)
+## Liability insurance
+
+ENAC requires **third-party liability insurance** adequate for the type of operation. It is indicated as mandatory also in the summary dedicated to drones **under 250 g with a camera**. Keep the policy available for inspection.
+
+## Foreign certificates
+
+EU certificates issued under Regulation (EU) 2019/947 are in principle **mutually recognised** across Member States. Non-EU certificates are a different case: check EASA and ENAC before relying on them for operations in Italy.
+
+## Links
+
+- [ENAC — UAS pilots](https://www.enac.gov.it/sicurezza-aerea/droni/piloti-uas/)
+- [ENAC web services (exams / certificates)](https://serviziweb.enac.gov.it/)
+- [D-Flight](https://www.d-flight.it/new_portal/)
+- [EASA — Open category](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones)

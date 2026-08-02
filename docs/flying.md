@@ -1,69 +1,75 @@
-# Regole di volo
+# Flight rules and pre-flight checklist
 
-> Fonte: [ENAC — Voli con droni: limitazioni e riserve dello spazio aereo](https://www.enac.gov.it/sicurezza-aerea/droni/zone-geografiche-space/voli-con-droni-uas-limitazioni-riserve-dello/) · [Garante Privacy — Droni](https://www.garanteprivacy.it/temi/droni).
+> Source: [ENAC — Open category](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/requisiti-generali-per-operare-nella) · [ENAC — geographical zones](https://www.enac.gov.it/sicurezza-aerea/droni/zone-geografiche-space/voli-con-droni-uas-limitazioni-riserve-dello/) · [Italian DPA — drones](https://www.garanteprivacy.it/temi/droni).
 
-## Limiti base in categoria Open
+## Baseline Open-category limits
 
-- **VLOS**: sempre a vista diretta del pilota.
-- **Quota**: max **120 m** dal punto più vicino della superficie.
-- **Assembramenti**: mai sorvolarli.
-- **Distanze dalle persone non coinvolte**: secondo sottocategoria (vedi [requirements.md](requirements.md)).
-- **Mezzo efficiente**, batteria adeguata, area di decollo e piano di rientro definiti.
+Unless a more specific rule or zone says otherwise:
 
-## Zone geografiche e nulla osta
+- **VLOS** — visual line of sight of the remote pilot (or a trained UA observer under the applicable conditions);
+- maximum height **120 m** above the closest point of the earth’s surface (with limited exceptions near obstacles);
+- respect subcategory distances from **uninvolved people**;
+- do **not** fly over assemblies of people in Open;
+- do not endanger other aircraft, people or property;
+- give way / stay clear of manned aviation.
 
-Le zone geografiche UAS sono pubblicate su [D-Flight](https://www.d-flight.it/new_portal/) (vedi [map.md](map.md)). Alcune situazioni tipiche:
+Subcategory A1/A2/A3 and the aircraft class refine *how close* you may get to people — see [requirements.md](requirements.md).
 
-### Vicinanze aeroporti
+## Geographical zones and clearances
 
-- Serve normalmente una **riserva di spazio aereo / nulla osta** (Direzione Territoriale ENAC o Aeronautica Militare).
-- **Deroga vicino a ostacoli artificiali**:
-  - zona **rossa**: entro **10 m lateralmente** e **3 m sopra** l'ostacolo, restando oltre **500 m** dal sedime aeroportuale → resta operazione **Specific**;
-  - zone di **altri colori**: entro **50 m lateralmente** e **5 m sopra** l'ostacolo → possibile anche in **Open**.
-- Sempre richiesto il **permesso del proprietario** dell'ostacolo.
-- Nelle zone con servizi ATC/AFIS il volo va **coordinato con l'ente ATS** (es. ATZ aeroportuale, Circolare ENAC ATM-09A par. 8.4).
+Italy publishes **UAS geographical zones** that can:
 
-### Sedime aeroportuale
+- prohibit flight;
+- require prior authorisation or coordination;
+- limit altitude or equipment;
+- restrict operations in time.
 
-- Solo in **categoria Specific**, per esigenze aeroportuali (ispezioni pista, luci, radioassistenze, ecc.), con **autorizzazione operativa** ENAC. Non si usano gli STS.
+Typical sensitive contexts (non-exhaustive):
 
-### Parchi naturali e aree protette
+- **airports and aerodromes** (including the surrounding protection volumes);
+- airport **grounds** and specific restricted areas;
+- **nature parks** and protected areas;
+- temporary restrictions for events, emergencies or security;
+- beaches and crowded coastal areas in peak season (often restricted or conditioned).
 
-- Vietato il sorvolo **solo** dove il divieto è stato approvato da ENAC e **pubblicato su D-Flight**.
-- Le zone attuali sono derivate dall'AIP e approssimate a forme geometriche: è in corso una revisione per allinearle ai confini reali dei parchi.
-- Nulla osta eventuale = competenza dell'**Ente Parco** che ha richiesto l'interdizione.
+The operational interface is **[D-Flight maps](https://www.d-flight.it/new_portal/services/mappe/)** — see [map.md](map.md). Permanent aeronautical detail lives in ENAV **AIP / eAIP** and **NOTAMs**.
 
-### Spiagge (stagione balneare)
+> ⚠️ Living near an airport does **not** automatically mean “no flight” or “free flight”. It means: open the map for the exact point and altitude every time.
 
-- Solo **ENAC** può vietare/limitare il sorvolo; enti diversi non possono introdurre divieti autonomi (sarebbero invalidi).
-- Il limite RAIT sulle spiagge (100 m dalla costa, 1° giugno–30 settembre) si applica ai voli **VFR**, **non** agli UAS.
-- Resta l'obbligo per il pilota di mantenere distanza di sicurezza dalle persone e non sorvolare assembramenti (art. 4.1(c) Reg. 2019/947; punti UAS.OPEN.020/030/040).
+## Privacy (Italian Data Protection Authority)
 
-> Principio generale ENAC: un divieto UAS è opponibile e sanzionabile **solo se presente su D-Flight**. Le sanzioni restano competenza ENAC anche se le norme sono trasposte in atti di enti non aeronautici.
+Flying a camera drone is also a **data-protection** activity when people can be identified:
 
-## Privacy (Garante)
+- have a lawful basis and a clear purpose;
+- minimise capture (angle, zoom, duration);
+- avoid systematic filming of neighbours’ private areas;
+- inform when appropriate; do not publish identifiable footage carelessly;
+- secure and delete imagery you do not need.
 
-Regole pratiche del Garante per l'uso ricreativo:
+The [Garante Privacy drones theme page](https://www.garanteprivacy.it/temi/droni) is the reference for the Italian framing. Aviation compliance does **not** replace GDPR compliance.
 
-- rispettare la sfera personale altrui: evitare riprese ravvicinate e identificabili di persone e proprietà private;
-- prestare attenzione a **diffusione/pubblicazione** delle immagini (social inclusi): richiede maggiori cautele;
-- informarsi sulle regole ENAC prima di volare;
-- se si subisce una violazione e si individua il pilota, si possono chiedere le forme di diffusione previste; in caso di abuso ci si può rivolgere al **Garante**.
+## Pre-flight checklist
 
-Riferimenti UE: Reg. 2016/679 (GDPR), Reg. 2019/947 e 2019/945, parere WP29 01/2015 sui droni.
+1. **Pilot competence** valid for the subcategory (A1/A3 or A2, or Specific privileges).
+2. **Operator registration** and QR/code affixed on the aircraft (when required).
+3. **Insurance** in force.
+4. **Aircraft airworthy**: props, battery health, firmware, compass/IMU as per manufacturer.
+5. **D-Flight map** for the exact take-off and operating area — altitude and time included.
+6. Any **authorisation / NOTAM / local ban** closed before walking out the door.
+7. **Weather and visibility** compatible with VLOS and manufacturer limits.
+8. **Privacy**: who could be filmed, how you will minimise and store footage.
+9. **Fail-safes** configured (RTH, max altitude, geofence if available) without using them as an excuse to break VLOS or zone rules.
+10. **Plan B**: landing zone if the primary area becomes unsafe.
 
-## Checklist pre-volo
+## After landing
 
-1. [Mappa D-Flight](https://www.d-flight.it/new_portal/) sul punto/quota/orario reali.
-2. Classe e massa del mezzo → categoria e sottocategoria.
-3. Registrazione operatore, QR sul drone, assicurazione RC, attestato.
-4. Direct Remote ID attivo e col codice operatore caricato (se obbligatorio).
-5. VLOS, < 120 m, fuori assembramenti, distanze rispettate.
-6. Meteo, batteria, efficienza, geofencing, rientro.
-7. Privacy e proprietà: niente riprese o diffusioni non necessarie.
+- Inspect the aircraft; log anything relevant if you fly often.
+- If you recorded people, apply your retention rule immediately.
+- If something abnormal happened near manned aviation or a restricted zone, keep facts (time, place, altitude) and report through the proper channels when required — do not invent enforcement on your own.
 
-## Link
+## Links
 
-- [ENAC — Limitazioni e riserve dello spazio aereo](https://www.enac.gov.it/sicurezza-aerea/droni/zone-geografiche-space/voli-con-droni-uas-limitazioni-riserve-dello/)
-- [Garante Privacy — Droni](https://www.garanteprivacy.it/temi/droni)
-- [Garante — Infografica uso ricreativo](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/6952903)
+- [ENAC — Open general requirements](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/requisiti-generali-per-operare-nella)
+- [ENAC — geographical zones / limitations](https://www.enac.gov.it/sicurezza-aerea/droni/zone-geografiche-space/voli-con-droni-uas-limitazioni-riserve-dello/)
+- [D-Flight maps](https://www.d-flight.it/new_portal/services/mappe/)
+- [Garante Privacy — drones](https://www.garanteprivacy.it/temi/droni)

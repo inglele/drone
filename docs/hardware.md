@@ -1,70 +1,71 @@
-# Hardware: classi, marcature e Remote ID
+# Hardware, classes and Direct Remote ID
 
-> Fonte: [EASA — Drones with class identification label C0–C6](https://www.easa.europa.eu/en/the-agency/faqs/drones-class-identification-label-c0-c6) · [EASA — Placing a drone on the market](https://www.easa.europa.eu/en/document-library/general-publications/placing-drone-market-class-identification-label) · Reg. delegato (UE) 2019/945.
+> Source: [Reg. (EU) 2019/945](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0945) · [EASA — Remote identification](https://www.easa.europa.eu/en/document-library/general-publications/remote-identification-will-become-mandatory-drones-across) · ASD-STAN EN 4709-002 / ASTM F3411.
 
-## Classi di identificazione (C0–C6)
+## Class marking on the product
 
-Il Regolamento (UE) 2019/945 definisce i requisiti di prodotto e le marcature di classe. Il mezzo deve mostrare **sul corpo** l'etichetta di classe e avere la **Dichiarazione di Conformità UE**.
+Look for the **class identification label** (C0–C6) on the aircraft or packaging. That label, together with the manufacturer’s instructions, decides:
 
-| Classe | Massa indicativa | Uso tipico | Remote ID integrato |
-|---|---|---|---|
-| **C0** | < 250 g | Open A1 | No (non richiesto) |
-| **C1** | < 900 g | Open A1 | **Sì** |
-| **C2** | < 4 kg | Open A2 | **Sì** |
-| **C3** | < 25 kg | Open A3 | **Sì** |
-| **C4** | < 25 kg | Open A3, no automazioni avanzate | No |
-| **C5** | derivato per Specific (STS-01) | Specific | **Sì** |
-| **C6** | derivato per Specific (STS-02) | Specific | **Sì** |
+- which Open subcategory you may use;
+- whether Direct Remote ID is built in;
+- which operational limitations apply by design.
 
-I droni con classe già in commercio sono elencati nella pagina EASA [Approved Drones for EU Operations](https://www.easa.europa.eu/en/domains/drones-air-mobility/drones-evtol-designs/approved-drones-eu-operations). Dello stesso modello possono esistere versioni con e senza marcatura: verificare prima dell'acquisto.
+No label → treat the aircraft as **unmarked / legacy** and apply the residual Open rules (weight-based, more restrictive).
 
-## Mezzi senza classe
+## Direct Remote ID — what it is
 
-- ammessi in Open solo se immessi sul mercato UE **prima del 31 dicembre 2023** (→ A1 se < 250 g, A3 se < 25 kg);
-- **autocostruiti** per uso personale ammessi (non kit pronto all'uso).
+**Direct Remote ID** is a local broadcast from the aircraft (not a phone app alone) that lets nearby receivers read, in clear text:
 
-## Direct Remote ID: cosa deve avere il mezzo
+- the operator registration number (or a session identifier, depending on the implementation);
+- the aircraft position, altitude and velocity;
+- the take-off position or the pilot/control station position;
+- a timestamp and emergency status when applicable.
 
-Dal **1 gennaio 2024** il sistema di identificazione remota diretta deve essere **attivo e aggiornato** per:
+It is a **broadcast**, not a command-and-control link. Receiving it does not give control of the drone.
 
-- tutti gli UAS in **categoria Specific** (inclusi gli scenari standard nazionali finché validi);
-- i droni di **classe** che lo prevedono (**C1, C2, C3, C5, C6** lo integrano di serie).
+### When it is mandatory
 
-Il sistema trasmette in broadcast locale, tipicamente:
+Across the EU, Direct Remote ID is mandatory for the relevant classes and for Specific-category operations from **1 January 2024** (EASA communication and the amended product rules). In practice:
 
-- codice/numero di registrazione **operatore** (o identificativo del mezzo);
-- **posizione**, **quota**, rotta e velocità del drone;
-- posizione del **pilota remoto** o, se non disponibile, **punto di decollo**;
-- stato di emergenza e marcatura temporale (secondo standard/implementazione).
+- **C1, C2, C3, C5, C6** — Remote ID by design (or equivalent means of compliance);
+- **Specific category** — Remote ID required for the operation;
+- **C0 / C4 / some legacy** — not the same obligation; absence of RID does **not** prove absence of a drone.
 
-Responsabilità operatore: caricare il proprio **codice operatore** (ricevuto su D-Flight) nel modulo Remote ID; se possiede più droni, lo stesso codice va su tutti.
+## Built-in vs add-on modules
 
-## Moduli Remote ID aggiuntivi (add-on)
+| Option | When |
+|---|---|
+| **Factory Remote ID** | Preferred: already certified with the aircraft class |
+| **Add-on Remote ID module** | For legacy aircraft that must enter a regime requiring RID, or as a retrofit where allowed |
 
-Per mezzi privi di Remote ID conforme esistono **moduli aggiuntivi** con Dichiarazione di Conformità UE. EASA pubblica un elenco (conformità dichiarata dal produttore, non verificata da EASA). Esempi presenti nell'elenco EASA:
+Examples of commercial add-on ecosystems (non-endorsement, for orientation only): Aerobits, BlueMark, Dronetag and similar modules implementing ASTM F3411 / ASD-STAN EN 4709-002.
 
-- Aerobits **idME / idME+ / idME PRO**
-- BlueMark **DroneBeacon** (db120/121/150…)
-- Dronetag **BS / Beacon / Mini / Mini 4G**
-- Dronavia **Fly ID**
-- FLARM **Atom UAV / Aurora**
-- TopView **Pollicino**, Zing **Z-RID LITE**, PrimeCor Tracker, AirPlate, ecc.
+Before buying a retrofit, check:
 
-> L'elenco cambia: consultare la [pagina EASA aggiornata](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones) prima di acquistare.
+1. the exact **means of compliance** claimed (EU Open / Specific);
+2. installation constraints (power, GNSS view, mounting);
+3. that the operator number is correctly configured and broadcast.
 
-## Standard tecnici di riferimento
+## Technical standards
 
-- **ASD-STAN EN 4709-002:2023** — Direct Remote Identification, means of compliance per il Reg. (UE) 2019/945 (classi C1/C2/C3; broadcast Bluetooth LE e Wi-Fi NAN).
-- **ASTM F3411** — Remote ID and Tracking (broadcast e network), base tecnica condivisa.
+| Standard | Role |
+|---|---|
+| **ASD-STAN EN 4709-002:2023** | European means of compliance for Direct Remote Identification |
+| **ASTM F3411** | Remote ID and Tracking (message formats, Bluetooth / Wi-Fi transport) |
 
-Questi due standard definiscono i metodi radio (Bluetooth Legacy/LR, Wi-Fi NAN, Wi-Fi Beacon) che un ricevitore locale deve saper decodificare — vedi [detection.md](detection.md).
+Open-source encode/decode and receiver stacks are collected under [OpenDroneID](https://github.com/opendroneid). See [detection.md](detection.md) for a passive reception architecture.
 
-## Nota d'acquisto
+## What to check before buying a drone in Italy
 
-Per uso ricreativo/perimetrale domestico, la scelta più semplice e conforme è un mezzo **con marcatura di classe C0 o C1**: C0 < 250 g minimizza gli obblighi, C1 aggiunge Remote ID integrato ma richiede attestato A1/A3 e registrazione.
+1. **Class label** C0–C6 and the manufacturer’s Open subcategory statement.
+2. Whether **Direct Remote ID** is integrated if you plan C1+ or Specific use.
+3. Maximum take-off mass and whether a camera is present → drives **registration**.
+4. Real sound level / geo-awareness features if advertised (class-dependent).
+5. Spare parts and battery transport rules (IATA / carrier), separate from aviation law but operationally critical.
 
-## Link
+## Links
 
-- [EASA — Classi C0–C6 (FAQ)](https://www.easa.europa.eu/en/the-agency/faqs/drones-class-identification-label-c0-c6)
-- [EASA — Vigilanza del mercato (ENAC)](https://www.enac.gov.it/sicurezza-aerea/droni/classi-di-uas/vigilanza-del-mercato-per-prodotti-uas)
-- [EUR-Lex — Reg. delegato (UE) 2019/945](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32019R0945)
+- [EASA — Remote identification becomes mandatory](https://www.easa.europa.eu/en/document-library/general-publications/remote-identification-will-become-mandatory-drones-across)
+- [EASA — class labels C0–C6 FAQ](https://www.easa.europa.eu/en/the-agency/faqs/drones-class-identification-label-c0-c6)
+- [OpenDroneID](https://github.com/opendroneid)
+- [ENAC — Specific category / Remote ID notes](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-specifica-specific-category/)

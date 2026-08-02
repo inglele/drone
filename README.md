@@ -1,50 +1,50 @@
-# 🛸 Droni in Italia — normativa, volo e monitoraggio
+# 🛸 Drones in Italy — rules, piloting and monitoring
 
-Guida pratica basata **esclusivamente su fonti ufficiali**: ENAC, D-Flight, ENAV, EASA, EUR-Lex, Garante Privacy, MIMIT.
+A practical guide based **only on official sources**: ENAC, D-Flight, ENAV, EASA, EUR-Lex, the Italian Data Protection Authority (Garante Privacy) and MIMIT.
 
-🌐 **Sito: [drone.inglele.com](https://drone.inglele.com)**
+🌐 **Site: [drone.inglele.com](https://drone.inglele.com)**
 
-> ⚠️ **Regola d'oro** — prima di ogni volo apri la [mappa D-Flight](https://www.d-flight.it/new_portal/) e interroga punto, quota e orario reali. Nessuna guida sostituisce la fonte ufficiale al momento del volo.
+> ⚠️ **Golden rule** — before every flight open the [D-Flight map](https://www.d-flight.it/new_portal/) and check the real location, altitude and time. No guide replaces the live official source at take-off time.
 
-## Sezioni
+## Sections
 
 ### 🔭 How to monitor a drone
-| Doc | Contenuto |
+| Doc | Content |
 |---|---|
-| [detection.md](docs/detection.md) | Rilevamento locale passivo: Direct Remote ID, OpenDroneID, Wi-Fi/SDR come indizi, livelli di confidenza, privacy, cosa **non** fare |
-| [hardware.md](docs/hardware.md) | Cosa trasmette un drone, classi con Remote ID integrato, moduli add-on, standard ASTM F3411 / EN 4709-002 |
+| [detection.md](docs/detection.md) | Passive local detection: Direct Remote ID, OpenDroneID, Wi-Fi/SDR as hints, confidence levels, privacy, what **not** to do |
+| [hardware.md](docs/hardware.md) | What a drone broadcasts, classes with built-in Remote ID, add-on modules, ASTM F3411 / EN 4709-002 |
 
 ### 🎓 How to be a pilot
-| Doc | Contenuto |
+| Doc | Content |
 |---|---|
-| [license.md](docs/license.md) | Attestati A1/A3 e A2, registrazione operatore D-Flight, codice QR, età, assicurazione, attestati esteri |
-| [requirements.md](docs/requirements.md) | Categorie Open/Specific/Certified, sottocategorie A1/A2/A3, classi C0–C6, obblighi operatore |
+| [license.md](docs/license.md) | A1/A3 and A2 certificates, D-Flight operator registration, QR code, age, insurance, foreign certificates |
+| [requirements.md](docs/requirements.md) | Open / Specific / Certified categories, A1/A2/A3 subcategories, classes C0–C6, operator duties |
 
 ### 🛫 How to fly a drone
-| Doc | Contenuto |
+| Doc | Content |
 |---|---|
-| [flying.md](docs/flying.md) | VLOS, limite 120 m, distanze, aeroporti, parchi, spiagge, privacy, checklist pre-volo |
-| [map.md](docs/map.md) | Mappe e zone geografiche UAS, come interrogare D-Flight, AIP/NOTAM ENAV |
+| [flying.md](docs/flying.md) | VLOS, 120 m ceiling, distances, airports, parks, beaches, privacy, pre-flight checklist |
+| [map.md](docs/map.md) | Maps and UAS geographical zones, how to query D-Flight, ENAV AIP/NOTAMs |
 
-### 📚 Riferimenti
-| Doc | Contenuto |
+### 📚 References
+| Doc | Content |
 |---|---|
-| [sources.md](docs/sources.md) | Enti, ruoli e link ufficiali verificati + normativa UE e standard tecnici |
+| [sources.md](docs/sources.md) | Authorities, roles and verified official links + EU law and technical standards |
 
-## Principi
+## Principles
 
-- **Solo fonti ufficiali.** Nessun blog, nessun forum: ENAC, D-Flight/ENAV, EASA, EUR-Lex, Garante Privacy, MIMIT.
-- **Solo monitoraggio passivo.** Nessun jamming, spoofing, deauth, takeover o intercettazione: sono illeciti e pericolosi. Il controllo delle interferenze radio spetta a MIMIT/CNCER e alle autorità.
-- **Privacy by design.** Elaborazione locale, retention minima, nessuna profilazione degli operatori.
+- **Official sources only.** No blogs, no forums: ENAC, D-Flight/ENAV, EASA, EUR-Lex, Italian DPA, MIMIT.
+- **Passive monitoring only.** No jamming, spoofing, deauth, takeover or interception: illegal and dangerous. Spectrum enforcement belongs to MIMIT/CNCER and the authorities.
+- **Privacy by design.** Local processing, short retention, no operator profiling.
 
-## Stato
+## Status
 
-Fonti verificate al **2 agosto 2026**. Le pagine ufficiali cambiano: in caso di dubbio prevale sempre la fonte live.
+Sources checked on **2 August 2026**. Official pages change: when in doubt, the live source always wins.
 
-## Contribuire
+## Contributing
 
-Correzioni benvenute via issue o pull request, purché **supportate da un link a una fonte ufficiale**.
+Corrections are welcome via issue or pull request, as long as they are **backed by a link to an official source**.
 
-## Licenza
+## Licence
 
-Contenuto documentale: [CC BY 4.0](LICENSE). Contenuto informativo, non consulenza legale né aeronautica.
+Documentary content: [CC BY 4.0](LICENSE). Informational only — not legal or aeronautical advice.

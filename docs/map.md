@@ -1,43 +1,43 @@
-# Mappe e zone geografiche UAS
+# Maps and UAS geographical zones
 
-> Fonte: [D-Flight — Mappe](https://www.d-flight.it/new_portal/services/mappe/) · [ENAV — AIP Italia](https://www.enav.it/cosa-facciamo/soluzioni-mercati/informazioni-aeronautiche/aip-italia-management-and-delivery).
+> Source: [D-Flight — Maps](https://www.d-flight.it/new_portal/services/mappe/) · [D-Flight — Services](https://www.d-flight.it/new_portal/servizi-d-flight/) · [ENAV — AIP Italy](https://www.enav.it/cosa-facciamo/soluzioni-mercati/informazioni-aeronautiche/aip-italia-management-and-delivery).
 
-## Chi gestisce lo spazio aereo dei droni
+## Who manages drone-relevant airspace
 
-- **ENAC** — Autorità italiana aviazione civile: regola le operazioni UAS, valuta e autorizza le zone geografiche, pubblica le restrizioni permanenti.
-- **ENAV** — gestisce lo spazio aereo italiano e, come AISP, pubblica **AIP Italia / eAIP** e NOTAM.
-- **D-Flight** — società del Gruppo ENAV, piattaforma nazionale UTM: registrazione operatore, codice/QR, flotta, dichiarazioni e **cartografia UAS**.
+- **ENAC** — Italian Civil Aviation Authority: UAS operating rules, geographical zones, permanent restrictions, market oversight and sanctions.
+- **ENAV** — manages Italian airspace and, as AISP, publishes **AIP Italy / eAIP** and NOTAMs.
+- **D-Flight** — ENAV Group company, national UTM platform: operator registration, code/QR, fleet, declarations and **UAS cartography** derived from AIP + ENAC provisions.
 
-## La mappa D-Flight
+## The D-Flight map
 
-- Rappresentazione **georeferenziata delle "Regole dell'Aria"** applicabili in Italia **sotto i 120 m**, basata sul Regolamento ENAC UAS-IT e sulla Circolare ATM-09A.
-- Le zone sono disponibili anche in **formato standard comunitario**, importabile in software terzi.
-- Le **restrizioni permanenti** sono pubblicate in **AIP Italia** e replicate su D-Flight.
+- A **georeferenced representation of the “Rules of the Air”** applicable in Italy **below 120 m**, based on the ENAC UAS-IT Regulation and Circular ATM-09A.
+- Thematic map with colours/zones; zones are also available in the **EU standard format** for import into third-party software (PRO users / commercial services).
+- **Permanent restrictions** are published in **AIP Italy** and **replicated** on D-Flight.
 
-## Come interrogarla (prima di ogni volo)
+### How to query it (every flight)
 
-1. Aprire [d-flight.it](https://www.d-flight.it/new_portal/) → sezione mappe.
-2. Cercare il **punto esatto** di volo (indirizzo o coordinate).
-3. Leggere il **dettaglio della zona**, non solo il colore: quota massima, condizioni, eventuale nulla osta o autorizzazione.
-4. Verificare **quota** e **orario** previsti.
-5. Se la zona richiede condizioni particolari (aeroporto, parco, area R/D/P, restrizione temporanea), seguire la procedura in [flying.md](flying.md).
+1. Open [d-flight.it](https://www.d-flight.it/new_portal/) → maps section.
+2. Search the **exact** flight point (address or coordinates).
+3. Read the **zone detail**, not only the colour: max altitude, conditions, any prior authorisation.
+4. Check the intended **altitude** and **time**.
+5. If the zone needs special conditions (airport, park, R/D/P area, temporary restriction), follow [flying.md](flying.md).
 
-> ⚠️ Una mappa **copiata, salvata o importata** in un sistema locale non è fonte operativa: le zone cambiano con NOTAM, restrizioni temporanee ed eventi. Interrogare sempre la fonte live.
+> ⚠️ A map **copied, saved or imported** into a local system is not an operational source: zones change (NOTAMs, temporary restrictions, events). Always query the live source.
 
-## Vicinanza agli aeroporti
+## Flying near airports
 
-Chi vive o vola entro qualche decina di chilometri da un aeroporto deve considerare **probabile** la presenza di zone con quota ridotta o subordinate a nulla osta. Non è un'assunzione da fare a memoria: va verificata sulla mappa live, per il punto e la quota reali.
+If you live or fly within a few tens of kilometres of an airport, treat reduced-altitude or prior-clearance zones as **plausible**. That is not something to assume from memory: confirm it on the live map for the real point and altitude.
 
-## AIP / NOTAM (approfondimento)
+## AIP / NOTAM (deeper dive)
 
-- **AIP Italia / eAIP**: pubblicazione ufficiale ENAV con struttura dello spazio aereo, aree R (Restricted), D (Danger), P (Prohibited), ATZ, ecc.
-- Consultazione: [portale servizi online ENAV](https://onlineservices.enav.it/enavWebPortalStatic/AIP/AIP/defaultInt.html).
-- Per l'operatore UAS ordinario l'interfaccia pratica resta **D-Flight**, che sintetizza quanto serve sotto i 120 m; AIP e NOTAM sono la fonte aeronautica di dettaglio.
+- **AIP Italy / eAIP**: official ENAV publication with airspace structure, R (Restricted), D (Danger), P (Prohibited) areas, ATZ, etc.
+- Access: [ENAV online services portal](https://onlineservices.enav.it/enavWebPortalStatic/AIP/AIP/defaultInt.html).
+- For ordinary UAS operators the practical interface remains **D-Flight**, which summarises what matters below 120 m. AIP/NOTAM are the detailed aeronautical source.
 
-## Link
+## Links
 
-- [D-Flight — Mappe](https://www.d-flight.it/new_portal/services/mappe/)
-- [D-Flight — Zone geografiche UAS in formato standard comunitario](https://www.d-flight.it/new_portal/d-flight-disponibili-le-zone-geografiche-uas-nel-formato-standard-comunitario/)
-- [D-Flight — Guide & Manuali](https://www.d-flight.it/new_portal/guide-manuali/)
-- [ENAV — AIP Italia](https://www.enav.it/cosa-facciamo/soluzioni-mercati/informazioni-aeronautiche/aip-italia-management-and-delivery)
+- [D-Flight — Maps](https://www.d-flight.it/new_portal/services/mappe/)
+- [D-Flight — UAS geographical zones in EU standard format](https://www.d-flight.it/new_portal/d-flight-disponibili-le-zone-geografiche-uas-nel-formato-standard-comunitario/)
+- [D-Flight — Guides & manuals](https://www.d-flight.it/new_portal/guide-manuali/)
+- [ENAV — AIP Italy](https://www.enav.it/cosa-facciamo/soluzioni-mercati/informazioni-aeronautiche/aip-italia-management-and-delivery)
 - [ENAV — eAIP online](https://onlineservices.enav.it/enavWebPortalStatic/AIP/AIP/defaultInt.html)

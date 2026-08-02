@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Droni — guida a normativa, volo e monitoraggio in Italia</title>
-<meta name="description" content="Guida pratica basata su fonti ufficiali ENAC, D-Flight, ENAV ed EASA: come diventare pilota, come volare in regola, come monitorare i droni in modo passivo.">
+<title>Drones in Italy — rules, piloting and passive monitoring</title>
+<meta name="description" content="Practical guide based only on official sources (ENAC, D-Flight, ENAV, EASA): how to become a pilot, how to fly legally, how to monitor drones passively.">
 <style>
   :root{
     --bg:#0e1116; --panel:#161b22; --line:#26303d; --fg:#e6edf3;
@@ -49,99 +49,99 @@
 <div class="wrap">
 
 <header>
-  <h1>🛸 Droni in Italia</h1>
-  <p class="sub">Guida pratica a <strong>normativa</strong>, <strong>abilitazioni</strong>, <strong>regole di volo</strong> e <strong>monitoraggio passivo</strong>, costruita esclusivamente su fonti ufficiali: ENAC, D-Flight, ENAV, EASA, EUR-Lex, Garante Privacy e MIMIT.</p>
+  <h1>🛸 Drones in Italy</h1>
+  <p class="sub">A practical guide to <strong>rules</strong>, <strong>pilot credentials</strong>, <strong>flight operations</strong> and <strong>passive monitoring</strong>, built only on official sources: ENAC, D-Flight, ENAV, EASA, EUR-Lex, the Italian Data Protection Authority and MIMIT.</p>
   <div class="badges">
-    <span class="badge">Fonti verificate: agosto 2026</span>
-    <span class="badge">Reg. (UE) 2019/947 &amp; 2019/945</span>
-    <span class="badge">Contenuto open-source</span>
+    <span class="badge">Sources checked: August 2026</span>
+    <span class="badge">Reg. (EU) 2019/947 &amp; 2019/945</span>
+    <span class="badge">Open-source content</span>
   </div>
   <div class="alert">
-    <strong>Regola d'oro.</strong> Prima di ogni volo apri la <a href="https://www.d-flight.it/new_portal/">mappa D-Flight</a> e interroga punto, quota e orario reali. Nessuna guida — questa inclusa — sostituisce la mappa ufficiale al momento del volo.
+    <strong>Golden rule.</strong> Before every flight, open the <a href="https://www.d-flight.it/new_portal/">D-Flight map</a> and check the real location, altitude and time. No guide — including this one — replaces the live official map at take-off time.
   </div>
 </header>
 
 <section>
   <h2>🔭 How to monitor a drone</h2>
-  <p class="lead">Rilevare e capire cosa vola sopra di te, restando nella legalità: solo tecniche passive.</p>
+  <p class="lead">Detect and understand what is flying near you while staying legal: passive techniques only.</p>
   <div class="grid">
     <a class="card" href="docs/detection.md">
-      <span class="num">Guida principale</span>
-      <h3>Rilevamento locale</h3>
-      <p>Direct Remote ID come sorgente primaria, ricevitori OpenDroneID, Wi-Fi e SDR come indizi secondari, livelli di confidenza, privacy e retention.</p>
+      <span class="num">Main guide</span>
+      <h3>Local detection</h3>
+      <p>Direct Remote ID as the primary source, OpenDroneID receivers, Wi-Fi/SDR as secondary hints, confidence levels, privacy and retention.</p>
     </a>
     <a class="card" href="docs/hardware.md">
-      <span class="num">Contesto tecnico</span>
-      <h3>Remote ID e classi</h3>
-      <p>Cosa trasmette un drone, quali classi lo integrano di serie, moduli aggiuntivi e standard ASTM F3411 / EN 4709-002.</p>
+      <span class="num">Technical context</span>
+      <h3>Remote ID and classes</h3>
+      <p>What a drone broadcasts, which classes include Remote ID by design, add-on modules and ASTM F3411 / EN 4709-002 standards.</p>
     </a>
-    <a class="card" href="docs/detection.md#cosa-non-fare-vincolo-assoluto">
-      <span class="num">Limiti legali</span>
-      <h3>Cosa NON fare</h3>
-      <p>Niente jammer, GPS spoofing, deauth o takeover: sono illeciti e pericolosi. Il controllo delle interferenze spetta alle autorità.</p>
+    <a class="card" href="docs/detection.md#what-not-to-do-hard-limit">
+      <span class="num">Legal limits</span>
+      <h3>What NOT to do</h3>
+      <p>No jamming, GPS spoofing, deauth or takeover: illegal and dangerous. Spectrum enforcement belongs to the authorities.</p>
     </a>
   </div>
 </section>
 
 <section>
   <h2>🎓 How to be a pilot</h2>
-  <p class="lead">Registrazione, attestati ed età: cosa serve davvero prima di alzarsi da terra.</p>
+  <p class="lead">Registration, certificates and age rules: what you actually need before take-off.</p>
   <div class="grid">
     <a class="card" href="docs/license.md">
-      <span class="num">Abilitazioni</span>
-      <h3>Patenti e registrazione</h3>
-      <p>Attestato A1/A3 (esame online ENAC) e A2, registrazione operatore su D-Flight, codice QR, età minima, assicurazione, attestati esteri.</p>
+      <span class="num">Credentials</span>
+      <h3>Licences and registration</h3>
+      <p>A1/A3 and A2 certificates, operator registration on D-Flight, QR code, minimum age, liability insurance, foreign certificates.</p>
     </a>
     <a class="card" href="docs/requirements.md">
-      <span class="num">Inquadramento</span>
-      <h3>Categorie e requisiti</h3>
-      <p>Open, Specific e Certified; sottocategorie A1/A2/A3; classi C0–C6; quale abilitazione serve per quale mezzo.</p>
+      <span class="num">Framework</span>
+      <h3>Categories and requirements</h3>
+      <p>Open, Specific and Certified; subcategories A1/A2/A3; classes C0–C6; which competence is required for which aircraft.</p>
     </a>
     <a class="card" href="docs/hardware.md">
-      <span class="num">Mezzo</span>
-      <h3>Scelta del drone</h3>
-      <p>Marcature di classe, droni legacy senza classe, autocostruiti e cosa verificare prima di comprare.</p>
+      <span class="num">Aircraft</span>
+      <h3>Choosing a drone</h3>
+      <p>Class markings, legacy drones without a class, home-built aircraft and what to check before buying.</p>
     </a>
   </div>
 </section>
 
 <section>
   <h2>🛫 How to fly a drone</h2>
-  <p class="lead">Dove, quanto in alto e con quali distanze: le regole operative e la checklist.</p>
+  <p class="lead">Where, how high and at what distances: operating rules and the pre-flight checklist.</p>
   <div class="grid">
     <a class="card" href="docs/flying.md">
-      <span class="num">Operatività</span>
-      <h3>Regole di volo</h3>
-      <p>VLOS, limite 120 m, distanze dalle persone, aeroporti, parchi, spiagge, privacy secondo il Garante e checklist pre-volo.</p>
+      <span class="num">Operations</span>
+      <h3>Flight rules</h3>
+      <p>VLOS, 120 m ceiling, distances from people, airports, parks, beaches, privacy under the Italian DPA and a pre-flight checklist.</p>
     </a>
     <a class="card" href="docs/map.md">
-      <span class="num">Spazio aereo</span>
-      <h3>Mappe e zone</h3>
-      <p>Come interrogare D-Flight nel modo giusto, zone geografiche UAS, AIP ed eAIP di ENAV, NOTAM.</p>
+      <span class="num">Airspace</span>
+      <h3>Maps and zones</h3>
+      <p>How to query D-Flight properly, UAS geographical zones, ENAV AIP/eAIP and NOTAMs.</p>
     </a>
     <a class="card" href="docs/sources.md">
-      <span class="num">Riferimenti</span>
-      <h3>Fonti ufficiali</h3>
-      <p>Enti, ruoli e link verificati: ENAC, D-Flight, ENAV, EASA, Garante Privacy, MIMIT e i regolamenti UE.</p>
+      <span class="num">References</span>
+      <h3>Official sources</h3>
+      <p>Authorities, roles and verified links: ENAC, D-Flight, ENAV, EASA, Italian DPA, MIMIT and the EU regulations.</p>
     </a>
   </div>
 </section>
 
 <section>
-  <h2>Collegamenti rapidi</h2>
+  <h2>Quick links</h2>
   <ul class="links">
-    <li><a href="https://www.d-flight.it/new_portal/">D-Flight — mappe e registrazione</a></li>
-    <li><a href="https://www.enac.gov.it/sicurezza-aerea/droni/">ENAC — sezione droni</a></li>
-    <li><a href="https://serviziweb.enac.gov.it/">ENAC — Servizi WEB (esami)</a></li>
-    <li><a href="https://www.easa.europa.eu/en/domains/drones-air-mobility">EASA — droni e mobilità aerea</a></li>
-    <li><a href="https://www.garanteprivacy.it/temi/droni">Garante Privacy — droni</a></li>
-    <li><a href="https://github.com/opendroneid">OpenDroneID — progetti open-source</a></li>
+    <li><a href="https://www.d-flight.it/new_portal/">D-Flight — maps and registration</a></li>
+    <li><a href="https://www.enac.gov.it/sicurezza-aerea/droni/">ENAC — drones section</a></li>
+    <li><a href="https://serviziweb.enac.gov.it/">ENAC — web services (exams)</a></li>
+    <li><a href="https://www.easa.europa.eu/en/domains/drones-air-mobility">EASA — drones and air mobility</a></li>
+    <li><a href="https://www.garanteprivacy.it/temi/droni">Italian DPA — drones</a></li>
+    <li><a href="https://github.com/opendroneid">OpenDroneID — open-source projects</a></li>
   </ul>
 </section>
 
 <footer>
-  <p>Contenuto informativo, non consulenza legale né aeronautica. In caso di divergenza prevalgono sempre le fonti ufficiali e le regole vigenti al momento del volo.</p>
-  <p>Sorgente e cronologia delle modifiche: <a href="https://github.com/inglele/drone">github.com/inglele/drone</a> · contenuto sotto licenza <a href="https://github.com/inglele/drone/blob/main/LICENSE">CC BY 4.0</a>.</p>
+  <p>Informational content only — not legal or aeronautical advice. Official sources and the rules in force at flight time always prevail.</p>
+  <p>Source and change history: <a href="https://github.com/inglele/drone">github.com/inglele/drone</a> · content under <a href="https://github.com/inglele/drone/blob/main/LICENSE">CC BY 4.0</a>.</p>
 </footer>
 
 </div>

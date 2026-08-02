@@ -1,111 +1,111 @@
-# Rilevamento locale di droni
+# Local drone detection
 
-> Fonte: [OpenDroneID](https://github.com/opendroneid) · ASD-STAN EN 4709-002 / ASTM F3411 · [MIMIT — controllo emissioni radio](https://www.mimit.gov.it/it/digitale/gestione-spettro-radio/controllo-emissioni-radioelettriche). Solo tecniche **passive e difensive**.
+> Source: [OpenDroneID](https://github.com/opendroneid) · ASD-STAN EN 4709-002 / ASTM F3411 · [MIMIT — radio emission control](https://www.mimit.gov.it/it/digitale/gestione-spettro-radio/controllo-emissioni-radioelettriche). **Passive and defensive techniques only.**
 
-## Obiettivo realistico
+## Realistic goal
 
-Rilevare e notificare in locale, **senza trasmettere né interferire**:
+Detect and notify locally, **without transmitting or interfering**:
 
-1. messaggi **Direct Remote ID** validi (Bluetooth LE, Wi-Fi Beacon, Wi-Fi NAN);
-2. opzionalmente, segnali Wi-Fi compatibili con alcuni droni consumer, sempre come indizio a **bassa confidenza**;
-3. correlazione con altri sensori (es. una telecamera) solo come **conferma**, non identificazione automatica certa.
+1. valid **Direct Remote ID** messages (Bluetooth LE, Wi-Fi Beacon, Wi-Fi NAN);
+2. optionally, Wi-Fi signals compatible with some consumer drones, always as a **low-confidence** hint;
+3. correlation with other sensors (e.g. a camera) only as **confirmation**, never as automatic certain identification.
 
-## Perché Remote ID è la sorgente primaria
+## Why Remote ID is the primary source
 
-- È uno **standard**: i droni C1/C2/C3/C5/C6 e tutti quelli in Specific lo trasmettono in chiaro in broadcast locale.
-- Esistono **ricevitori open-source** già pronti (Bluetooth + Wi-Fi).
-- Contiene già posizione, quota e identificativo → dati utili e strutturati.
+- It is a **standard**: C1/C2/C3/C5/C6 drones and Specific-category aircraft broadcast it in the clear locally.
+- Ready **open-source receivers** already exist (Bluetooth + Wi-Fi).
+- It already carries position, altitude and an identifier → structured, useful data.
 
-**Limite decisivo:** l'assenza di Remote ID **non** prova l'assenza di un drone. C0, C4, alcuni legacy/autocostruiti, mezzi non conformi o con apparato guasto possono non trasmetterlo. Inoltre il Remote ID è un **broadcast informativo**, non la rete di comando e controllo.
+**Decisive limit:** absence of Remote ID does **not** prove absence of a drone. C0, C4, some legacy/home-built aircraft, non-compliant aircraft or a failed RID unit may not broadcast. Remote ID is also an **informational broadcast**, not the command-and-control link.
 
-## Architettura di riferimento (stable first)
+## Reference architecture (stable first)
 
 ```text
 Direct Remote ID (BLE / Wi-Fi Beacon / Wi-Fi NAN)
-                 ↓ ricezione passiva
-ricevitore locale dedicato (vicino a finestra / esterno coperto)
-                 ↓ eventi normalizzati, rete IoT
-            MQTT locale
+                 ↓ passive reception
+dedicated local receiver (near a window / covered outdoor spot)
+                 ↓ normalised events, IoT network
+            local MQTT
                  ↓
-Home Assistant (o altra domotica): sensori, mappa "Droni", storico breve, notifica
+home automation (e.g. Home Assistant): sensors, "Drones" map, short history, notification
 ```
 
-### Fase 0 — prova senza infrastruttura
+### Phase 0 — prove it without infrastructure
 
-Usare per qualche giorno un **telefono Android compatibile** con l'app open-source [OpenDroneID Receiver](https://github.com/opendroneid/receiver-android): supporta Bluetooth, Wi-Fi NAN e Wi-Fi Beacon secondo ASTM F3411 e ASD-STAN EN 4709-002. Serve a misurare copertura e traffico reale **prima** di comprare hardware.
+For a few days, use a **compatible Android phone** with the open-source [OpenDroneID Receiver](https://github.com/opendroneid/receiver-android) app: Bluetooth, Wi-Fi NAN and Wi-Fi Beacon per ASTM F3411 and ASD-STAN EN 4709-002. Measure real coverage and traffic **before** buying hardware.
 
-- La compatibilità dipende molto da telefono/driver (Samsung Galaxy S10 e Huawei Mate 20 Pro tra i più affidabili nei test del progetto per Bluetooth Long Range).
-- Su Android 8+ lo scan Wi-Fi Beacon è **throttled**: per test intensivi serve Developer Mode + disattivazione throttling.
-- L'app stessa avverte: verificare **visivamente** che il segnale corrisponda a un drone reale.
+- Compatibility depends heavily on phone/drivers (Samsung Galaxy S10 and Huawei Mate 20 Pro are among the more reliable devices in the project’s Bluetooth Long Range tests).
+- On Android 8+ Wi-Fi Beacon scanning is **throttled**: intensive tests need Developer Mode + throttling disabled.
+- The app itself warns you: **visually verify** that the signal matches a real drone.
 
-### Fase 1 — ricevitore permanente
+### Phase 1 — permanent receiver
 
-Nodo dedicato a basso consumo:
+Low-power dedicated node:
 
-- mini-PC / Raspberry Pi o Android dedicato;
-- **Bluetooth 5** con supporto agli advertising usati (Legacy + Long Range/Extended);
-- adattatore **Wi-Fi separato** compatibile con monitor mode se si vogliono i metodi Wi-Fi;
-- decoder basato su [OpenDroneID Core C](https://github.com/opendroneid/opendroneid-core-c) (encode/decode messaggi ODID) o ricevitore compatibile;
-- opzione scanner Wi-Fi NAN/Beacon + BT: [unix_rid_capture](https://github.com/sxjack/unix_rid_capture);
-- bridge locale → **MQTT**, nessun cloud.
+- mini-PC / Raspberry Pi or a dedicated Android device;
+- **Bluetooth 5** with support for the relevant advertising modes (Legacy + Long Range/Extended);
+- a **separate Wi-Fi adapter** with monitor mode if you want the Wi-Fi methods;
+- decoder based on [OpenDroneID Core C](https://github.com/opendroneid/opendroneid-core-c) or a compatible receiver;
+- optional Wi-Fi NAN/Beacon + BT scanner: [unix_rid_capture](https://github.com/sxjack/unix_rid_capture);
+- local bridge → **MQTT**, no cloud.
 
-### Entità proposte (esempio Home Assistant)
+### Example entities (Home Assistant)
 
 - `binary_sensor.drone_remote_id_detected`
 - `sensor.drone_remote_id_count`
 - `sensor.drone_nearest_distance`
 - `sensor.drone_last_seen`
-- evento `drone_remote_id` con coordinate, quota, velocità, tipo ID, RSSI
-- mappa dedicata **"Droni"**, separata da eventuali radar ADS-B degli aeromobili
+- `drone_remote_id` event with coordinates, altitude, speed, ID type, RSSI
+- a dedicated **"Drones"** map, separate from any manned-aircraft ADS-B radar
 
-**Regola di allerta:** notificare solo un messaggio RID **decodificato e recente** entro una geofence locale. Deduplicare per identificativo temporaneo, applicare cooldown. Tutto ciò che è solo radio/RSSI resta "da verificare".
+**Alerting rule:** notify only on a **decoded, recent** RID message inside a local geofence. Deduplicate by temporary identifier and apply a cooldown. Anything that is only radio/RSSI stays "to be verified".
 
-## Scansione delle reti di comando Wi-Fi
+## Scanning command-and-control Wi-Fi
 
-Si possono osservare **passivamente** beacon e frame di gestione Wi-Fi, senza associarsi. È però **sorgente secondaria**:
+You may **passively** observe Wi-Fi beacons and management frames without associating. This remains a **secondary** source:
 
-- alcuni droni economici creano un normale access point Wi-Fi riconoscibile (SSID/OUI);
-- SSID, MAC/OUI e pattern radio sono **euristiche facilmente modificabili**;
-- molti droni moderni usano link **proprietari** (OFDM/frequency hopping) che non appaiono come normale Wi-Fi;
-- un **SDR / analizzatore di spettro** mostra energia radio (2.4/5.8 GHz) ma **da solo non prova** che sia un drone;
-- la distanza da **RSSI** è molto approssimativa, non dà posizione affidabile.
+- some cheap drones create a normal Wi-Fi access point (SSID/OUI);
+- SSID, MAC/OUI and radio patterns are **heuristics that are easy to change**;
+- many modern drones use **proprietary** links (OFDM / frequency hopping) that never appear as normal Wi-Fi;
+- an **SDR / spectrum analyser** shows RF energy (2.4/5.8 GHz) but **alone does not prove** a drone;
+- distance from **RSSI** is very approximate and does not give a reliable position.
 
-### Livelli di confidenza (obbligatori)
+### Confidence levels (mandatory)
 
-| Livello | Condizione |
+| Level | Condition |
 |---|---|
-| **Alta** | Remote ID valido + posizione coerente e recente |
-| **Media** | Più indicatori indipendenti (radio + conferma ottica) |
-| **Bassa** | Solo SSID/OUI, picco RF o classificazione video |
+| **High** | Valid Remote ID + coherent, recent position |
+| **Medium** | Several independent indicators (radio + optical confirmation) |
+| **Low** | SSID/OUI only, RF peak or video classification alone |
 
-## Privacy e conservazione
+## Privacy and retention
 
-- elaborazione **locale**, nessun upload cloud di default;
-- conservare solo i campi necessari e per poco (proposta: eventi dettagliati 24 h, aggregati 30 gg);
-- **non** risalire all'identità dell'operatore, **non** pubblicare codice operatore o posizione del pilota;
-- accesso limitato a dashboard e log;
-- per conferma video: mascherare strada e proprietà dei vicini, clip solo per evento concreto;
-- documentare scopo, retention e cancellazione prima di attivare registrazioni sistematiche.
+- **local** processing, no cloud upload by default;
+- keep only necessary fields and only briefly (proposal: detailed events 24 h, aggregates 30 days);
+- do **not** try to identify the operator, do **not** publish operator codes or pilot position;
+- restrict access to dashboards and logs;
+- for video confirmation: mask the street and neighbours’ property; keep clips only for a concrete event;
+- document purpose, retention and deletion **before** enabling systematic recordings.
 
-## Cosa NON fare (vincolo assoluto)
+## What NOT to do (hard limit)
 
-- **Niente jammer, GPS spoofing, deauth, injection o interferenze**: mettono in pericolo il volo e disturbano servizi radio. Il controllo/rimozione delle interferenze spetta al **MIMIT/CNCER** e alle autorità; le iniziative private sono illecite.
-- Niente tentativi di **takeover** o atterraggio forzato del drone.
-- Niente **intercettazione** del payload o delle immagini trasmesse.
-- Niente denuncia automatica basata sul solo RSSI/SSID/mancato Remote ID.
+- **No jammers, GPS spoofing, deauth, injection or interference**: they endanger flight and disturb radio services. Control and removal of interference belong to **MIMIT/CNCER** and the authorities; private initiatives are unlawful.
+- No attempts to **take over** or force-land the drone.
+- No **interception** of the payload or of images being transmitted.
+- No automatic report based only on RSSI/SSID/missing Remote ID.
 
-In caso di pericolo o condotta intrusiva ripetuta: conservare solo evidenze lecite e proporzionate (ora, direzione, video dalla propria proprietà, dati RID ricevuti), **non** agire sul collegamento radio, rivolgersi alle **forze dell'ordine**. Solo le autorità collegano il codice operatore all'identità registrata.
+If there is danger or repeated intrusive behaviour: keep only lawful, proportionate evidence (time, direction, video from your own property, RID data received), **do not** act on the radio link, contact **law enforcement**. Only the authorities can bind an operator code to a registered identity.
 
-## Piano consigliato
+## Recommended plan
 
-1. validare la ricezione **Direct Remote ID** con uno smartphone Android;
-2. misurare copertura e falsi negativi nella posizione reale;
-3. solo se utile, realizzare il **ricevitore locale dedicato** con MQTT;
-4. aggiungere Wi-Fi generico / SDR / visione come sensori ausiliari, **mai** come prova autonoma.
+1. validate **Direct Remote ID** reception with an Android smartphone;
+2. measure coverage and false negatives at the real location;
+3. only if useful, build a **dedicated local receiver** with MQTT;
+4. add generic Wi-Fi / SDR / vision as auxiliary sensors, **never** as stand-alone proof.
 
-## Link
+## Links
 
-- [OpenDroneID — organizzazione](https://github.com/opendroneid)
+- [OpenDroneID organisation](https://github.com/opendroneid)
 - [OpenDroneID Receiver Android](https://github.com/opendroneid/receiver-android)
 - [OpenDroneID Core C](https://github.com/opendroneid/opendroneid-core-c)
-- [MIMIT — CNCER controllo emissioni](https://www.mimit.gov.it/it/digitale/gestione-spettro-radio/controllo-emissioni-radioelettriche)
+- [MIMIT — CNCER emission control](https://www.mimit.gov.it/it/digitale/gestione-spettro-radio/controllo-emissioni-radioelettriche)

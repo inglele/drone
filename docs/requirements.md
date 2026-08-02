@@ -1,82 +1,79 @@
-# Requisiti e categorie operative
+# Categories, classes and operator requirements
 
-> Fonte: [ENAC — Operatori di droni](https://www.enac.gov.it/sicurezza-aerea/droni/operatori-di-droni-uas/) · [EASA — Open Category](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones) · Reg. (UE) 2019/947.
+> Source: [Reg. (EU) 2019/947](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0947) · [Reg. (EU) 2019/945](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0945) · [ENAC — Open category](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/requisiti-generali-per-operare-nella).
 
-Il quadro UE definisce **tre categorie** in base al rischio: **Open**, **Specific**, **Certified**.
+## Three operational categories
 
-## Categoria Open (basso rischio)
-
-Nessuna autorizzazione operativa preventiva, purché siano rispettati **tutti** i requisiti:
-
-- UAS **< 25 kg**;
-- volo **VLOS** (a vista);
-- altezza massima **120 m** dal punto più vicino della superficie terrestre;
-- niente sorvolo di **assembramenti** di persone;
-- rispetto della **sottocategoria** (A1/A2/A3).
-
-### Mezzi ammessi in Open
-
-- drone con **etichetta di classe C0–C4**;
-- **autocostruito** per uso personale (non kit pronto);
-- **senza classe** solo se immesso sul mercato UE **prima del 31 dicembre 2023**.
-
-### Sottocategorie
-
-| Sub | Principio | Distanza dalle persone non coinvolte |
+| Category | Risk level | Typical use |
 |---|---|---|
-| **A1** | Può volare sopra persone, mai su assembramenti | Sorvolo di non coinvolti da evitare/minimizzare |
-| **A2** | Vicino alle persone | Regola **1:1**, minimo **30 m** (riducibili a **5 m** in low-speed 3 m/s) |
-| **A3** | Lontano dalle persone | Regola 1:1, minimo 30 m e comunque la distanza percorsa in 2 s alla velocità massima; **≥ 150 m** da zone residenziali, industriali, commerciali e ricreative |
+| **Open** | Low | Hobby, simple photography, flights within standard limits |
+| **Specific** | Medium | Beyond Open limits (BVLOS, heavier aircraft, special environments) |
+| **Certified** | High | Operations comparable to manned aviation (e.g. transport of people) |
 
-### Mezzo → sottocategoria → competenza
+Most private and light professional use sits in **Open**.
 
-| Mezzo | Sub | Registrazione operatore | Competenza pilota | Età min. |
-|---|---|---|---|---|
-| **C0 < 250 g** | A1 (anche A3) | No, salvo camera/sensore e non giocattolo | Leggere il manuale | 16* (nessuna se giocattolo) |
-| **Legacy/autocostruito < 250 g** | A1 (anche A3) | No, salvo camera/sensore | Nessun addestramento | Nessuna |
-| **C1 < 900 g** | A1 (anche A3) | Sì | A1/A3 | 16* |
-| **C2 < 4 kg** | A2 (anche A3) | Sì | A2 (o A1/A3 se usato in A3) | 16* |
-| **C3 < 25 kg** | A3 | Sì | A1/A3 | 16* |
-| **C4 < 25 kg** | A3 | Sì | A1/A3 | 16* |
-| **Legacy < 25 kg (pre-2024)** | A3 | Sì | A1/A3 | 16* |
+## Open subcategories
 
-\* Uno Stato può abbassare il minimo fino a 12 anni, con effetto solo sul proprio territorio.
+| Subcategory | Idea | Distance from uninvolved people |
+|---|---|---|
+| **A1** | Fly over people is limited / allowed only under strict conditions for the lightest classes | Closest allowed profile, with class-dependent limits |
+| **A2** | Fly close to people | Reduced horizontal distances with a C2 aircraft and A2 pilot certificate |
+| **A3** | Fly far from people | Keep a large safety distance from residential, commercial, industrial and recreational areas |
 
-### Obblighi generali dell'operatore (Open)
+Exact metric distances and overflight rules depend on the **aircraft class** and the current ENAC / EASA tables — always read the product class and the official subcategory page together.
 
-1. Registrazione su D-Flight + QR/codice operatore sul drone.
-2. Pilota con attestato adeguato (dettagli in [license.md](license.md)).
-3. Assicurazione RC adeguata.
-4. Verifica **zone geografiche** consentite/vietate su D-Flight (dettagli in [map.md](map.md)).
-5. Direct Remote ID attivo e aggiornato quando obbligatorio (dettagli in [hardware.md](hardware.md)).
+## Aircraft classes C0–C6 (product side)
 
-## Categoria Specific (rischio medio)
+Regulation (EU) 2019/945 defines **class identification labels**. In short:
 
-Si entra in Specific quando si esce dai limiti Open, per esempio:
+| Class | Rough profile | Remote ID |
+|---|---|---|
+| **C0** | Very light, toy-like profile | Not required as for higher classes |
+| **C1** | Light, limited energy / speed | Direct Remote ID |
+| **C2** | Suitable for A2 operations | Direct Remote ID |
+| **C3** | Larger Open aircraft, A3-oriented | Direct Remote ID |
+| **C4** | No automatic modes / limited assistance | Not the same RID profile as C1–C3 |
+| **C5 / C6** | Oriented to standard scenarios in Specific | Direct Remote ID |
 
-- volo **BVLOS**;
-- **oltre 120 m**;
-- **MTOM > 25 kg**;
-- sgancio di materiali / spargimento di sostanze;
-- operazioni con **sciami**.
+A drone **without a class label** (legacy / privately built) can still be flown in Open only under the residual rules for unmarked aircraft (weight thresholds and stricter operational limits). See [hardware.md](hardware.md).
 
-Tre modalità operative:
+## Mapping aircraft → subcategory → pilot competence
 
-- adesione a uno **scenario standard (STS)** europeo applicabile;
-- **Autorizzazione Operativa** rilasciata da ENAC;
-- certificato **LUC** (Light UAS Operator Certificate).
+| Aircraft | Typical Open subcategory | Pilot competence |
+|---|---|---|
+| C0 / under 250 g with limited features | A1 | Read the user manual; A1/A3 often still useful/required depending on mass and sensors |
+| C1 | A1 | **A1/A3 certificate** |
+| C2 | A2 (or A3) | **A2 certificate** for A2 operations; A1/A3 for A3 |
+| C3 / C4 | A3 | **A1/A3 certificate** |
+| Legacy under 500 g | A1 residual rules | **A1/A3** in practice for almost all non-toy use |
+| Legacy under 25 kg | A3 residual rules | **A1/A3** |
 
-⚠️ **Gli scenari standard nazionali IT-STS01 e IT-STS02 non sono più utilizzabili dal 1 gennaio 2026** (avvertenza ENAC). Le relative dichiarazioni hanno perso validità automaticamente.
+This table is a **navigation aid**, not a substitute for the ENAC class/subcategory pages.
 
-Caso a parte: attività in **Club/Associazioni di aeromodellismo** ex art. 16 Reg. (UE) 2019/947.
+## Operator obligations (Open)
 
-## Categoria Certified (rischio elevato)
+Regardless of who holds the stick:
 
-Rischio paragonabile all'aviazione tradizionale: può richiedere certificazione dell'aeromobile e dell'operatore e licenza del pilota. **Non** è il percorso ordinario per droni domestici o ricreativi.
+- register on D-Flight when required and mark every aircraft with the operator code / QR;
+- ensure the remote pilot is competent for the subcategory;
+- ensure the operation stays inside Open limits (VLOS, height, areas, distances);
+- carry adequate **third-party liability insurance**;
+- respect privacy and geographical zones (see [flying.md](flying.md) and [map.md](map.md)).
 
-## Link
+## Specific category — short note
 
-- [ENAC — Requisiti generali categoria aperta](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/requisiti-generali-per-operare-nella)
-- [ENAC — Sottocategorie A1, A2, A3](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/sottocategorie-a1-a2-a3)
-- [ENAC — Categoria specifica](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-specifica-specific-category/)
-- [EASA — Open Category low risk](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones)
+If the intended flight does **not** fit Open, do not invent a workaround. You need one of:
+
+- an operational authorisation from ENAC, or
+- a valid EU standard scenario (STS) declaration, or
+- a Light UAS Operator Certificate (LUC) with the relevant privileges.
+
+Italian **IT-STS01 / IT-STS02** ceased to be valid on **1 January 2026**. Plan on the current EU instruments only.
+
+## Links
+
+- [ENAC — Open category general requirements](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/requisiti-generali-per-operare-nella)
+- [ENAC — subcategories A1, A2, A3](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-aperta-open-category/sottocategorie-a1-a2-a3)
+- [ENAC — Specific category](https://www.enac.gov.it/sicurezza-aerea/droni/categoria-specifica-specific-category/)
+- [EASA — Open category](https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/open-category-low-risk-civil-drones)
+- [EASA — class labels C0–C6 FAQ](https://www.easa.europa.eu/en/the-agency/faqs/drones-class-identification-label-c0-c6)
