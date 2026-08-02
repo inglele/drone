@@ -3,6 +3,8 @@
 A practical guide based **only on official sources**: ENAC, D-Flight, ENAV, EASA, EUR-Lex, the Italian Data Protection Authority (Garante Privacy) and MIMIT.
 
 🌐 **Site: [drone.inglele.com](https://drone.inglele.com)**
+> 🌐 On the live site, topic pages are rendered from these markdown files via `view.html` (no content duplication).
+
 
 > ⚠️ **Golden rule** — before every flight open the [D-Flight map](https://www.d-flight.it/new_portal/) and check the real location, altitude and time. No guide replaces the live official source at take-off time.
 
