@@ -30,13 +30,26 @@ dedicated local receiver (near a window / covered outdoor spot)
 home automation (e.g. Home Assistant): sensors, "Drones" map, short history, notification
 ```
 
-### Phase 0 — prove it without infrastructure
+### Step 1 — phone app first (no hardware)
 
-For a few days, use a **compatible Android phone** with the open-source [OpenDroneID Receiver](https://github.com/opendroneid/receiver-android) app: Bluetooth, Wi-Fi NAN and Wi-Fi Beacon per ASTM F3411 and ASD-STAN EN 4709-002. Measure real coverage and traffic **before** buying hardware.
+Start here. Do **not** buy a fixed receiver until a phone proves that Remote ID is useful at your location.
 
+1. Install **OpenDroneID Receiver** on a compatible **Android** phone:
+   - Google Play (OpenStreetMap build): [OpenDroneID OSM](https://play.google.com/store/apps/details?id=org.opendroneid.android_osm)
+   - Source / docs: [opendroneid/receiver-android](https://github.com/opendroneid/receiver-android)
+2. Allow Bluetooth and location permissions (needed for scanning/map).
+3. Leave it scanning outdoors or at a window for real sessions, not only a 30-second indoor check.
+4. Note what you get: drone on map, pilot/take-off point if present, RSSI/range feel, misses.
+
+The app listens for Direct Remote ID over **Bluetooth LE / Bluetooth Long Range**, **Wi-Fi NAN** and **Wi-Fi Beacon** (ASTM F3411 / ASD-STAN EN 4709-002).
+
+Practical limits:
+
+- **Android only** for this reference app; iPhone is not a good Phase-0 receiver today.
 - Compatibility depends heavily on phone/drivers (Samsung Galaxy S10 and Huawei Mate 20 Pro are among the more reliable devices in the project’s Bluetooth Long Range tests).
-- On Android 8+ Wi-Fi Beacon scanning is **throttled**: intensive tests need Developer Mode + throttling disabled.
+- On Android 8+ Wi-Fi Beacon scanning is **throttled**: intensive tests need Developer Mode + Wi-Fi scan throttling disabled.
 - The app itself warns you: **visually verify** that the signal matches a real drone.
+- No Remote ID on screen still does **not** prove the sky is empty.
 
 ### Phase 1 — permanent receiver
 
@@ -98,14 +111,15 @@ If there is danger or repeated intrusive behaviour: keep only lawful, proportion
 
 ## Recommended plan
 
-1. validate **Direct Remote ID** reception with an Android smartphone;
-2. measure coverage and false negatives at the real location;
+1. **Step 1 — phone app:** install [OpenDroneID OSM](https://play.google.com/store/apps/details?id=org.opendroneid.android_osm) and validate Direct Remote ID reception;
+2. measure coverage and false negatives at the real location for a few days;
 3. only if useful, build a **dedicated local receiver** with MQTT;
 4. add generic Wi-Fi / SDR / vision as auxiliary sensors, **never** as stand-alone proof.
 
 ## Links
 
+- [OpenDroneID Receiver on Google Play (OSM)](https://play.google.com/store/apps/details?id=org.opendroneid.android_osm)
+- [OpenDroneID Receiver Android source](https://github.com/opendroneid/receiver-android)
 - [OpenDroneID organisation](https://github.com/opendroneid)
-- [OpenDroneID Receiver Android](https://github.com/opendroneid/receiver-android)
 - [OpenDroneID Core C](https://github.com/opendroneid/opendroneid-core-c)
 - [MIMIT — CNCER emission control](https://www.mimit.gov.it/it/digitale/gestione-spettro-radio/controllo-emissioni-radioelettriche)
